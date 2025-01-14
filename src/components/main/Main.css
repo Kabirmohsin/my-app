@@ -28,7 +28,7 @@
 .main .greet{
     margin: 35px 0px;
     font-size: 45px;
-    color: #c4c7c5;
+    color: #8a8f8b;
     font-weight: 500;
     padding: 20px;
 }
@@ -191,4 +191,8 @@
     .search-box div{
         gap: 5px;
     }
+}
+
+.file{
+    display: none;
 }

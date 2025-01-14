@@ -29,6 +29,10 @@ const Main = () => {
     }
   };
 
+  const handleFile = () => {
+    document.querySelector(".file").click();
+  }
+
   return (
     <div className="main">
       {/* Navigation Section */}
@@ -101,7 +105,8 @@ const Main = () => {
               value={input}
             />
             <div>
-              <FcGallery className="img" />
+              <input type="file" className="file"/>
+              <FcGallery className="img" onClick={handleFile} />
               <FaMicrophone className="img" />
               {input ? <IoSend className="img" onClick={handleSend} /> : null}
             </div>
