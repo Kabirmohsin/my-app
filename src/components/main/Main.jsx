@@ -1,6 +1,6 @@
-import React, { useContext } from "react";
+import React ,{ useContext } from "react";
 import "./Main.css";
-import user from "../../assets/user.jpg";
+// import user from "../../assets/user.jpg";
 import { FaRegCompass } from "react-icons/fa";
 import { FaRegLightbulb, FaRegMessage } from "react-icons/fa6";
 import { FaCode } from "react-icons/fa";
@@ -37,8 +37,8 @@ const Main = () => {
     <div className="main">
       {/* Navigation Section */}
       <div className="nav">
-        <p>Gemini</p>
-        <img src={user} alt="User Avatar" />
+        <p>Career Adviser</p>
+        <img src='./logo.jpeg' alt="Career Adviser" id="logo" />
       </div>
 
       {/* Main Container */}
@@ -48,7 +48,7 @@ const Main = () => {
             {/* Greeting Section */}
             <div className="greet">
               <p>
-                <span>Hello, Shivam.</span>
+                <span>Hello, Student.</span>
               </p>
               <p>How Can I Help You Today?</p>
             </div>
@@ -77,7 +77,7 @@ const Main = () => {
           <div className="result">
             {/* Result Section */}
             <div className="result-title">
-              <img src={user} alt="User Avatar" />
+              <img src='./logo.jpeg' alt="User Avatar" id="logo" />
               <p>{recentPrompt}</p>
             </div>
             <div className="result-data">
@@ -100,7 +100,7 @@ const Main = () => {
           <div className="search-box">
             <input
               type="text"
-              placeholder="Enter a prompt here."
+              placeholder="Enter your question."
               onChange={(e) => setInput(e.target.value)}
               value={input}
             />

@@ -1,14 +1,17 @@
 import React from "react";
-import SideBar from "./components/sidebar/SideBar";
-import Main from "./components/main/Main";
-import ContextProvider from "./context/Context";
+import {Route, Routes} from "react-router-dom";
+import Signup from "./components/auth/Signup";
+import Career from "./Career";
 
 const App = () => {
   return (
-    <ContextProvider>
-      <SideBar />
-      <Main />
-    </ContextProvider>
+   <>
+   <Routes>
+<Route path="/" element={<Signup/>} />
+<Route path="career" element={<Career/>} />
+    
+   </Routes>
+   </>
   );
 };
 

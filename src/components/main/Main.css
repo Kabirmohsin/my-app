@@ -196,3 +196,8 @@
 .file{
     display: none;
 }
+
+#logo{
+    width: 10vw;
+    height: 10vh;
+}
